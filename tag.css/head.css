@@ -1,0 +1,46 @@
+main {
+    max-width: 950px;
+    margin: 40px auto;
+    padding: 0 25px;
+}
+
+h2 {
+    color: #60a5fa;
+    margin: 35px 0 15px;
+    border-bottom: 2px solid #3b82f6;
+    padding-bottom: 8px;
+}
+
+.head {
+    color: white;
+    border-bottom: none;
+    margin: 0;
+    padding: 0;
+}
+
+pre {
+    background: #1e2937;
+    padding: 20px;
+    border-radius: 10px;
+    border-left: 5px solid #3b82f6;
+    font-size: 18px;
+    margin: 15px 0;
+}
+
+ul {
+    margin-left: 20px;
+}
+
+p,
+li {
+    font-size: 19px;
+}
+
+.back-btn {
+    color: #3b82f6;
+    text-decoration: none;
+    font-size: 20px;
+    display: inline-block;
+    margin: 20px 0;
+    font-weight: bold;
+}

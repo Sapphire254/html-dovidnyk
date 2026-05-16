@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>&lt;link&gt; - ТЕГ</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../tag.css/link.css">
+</head>
+
+<body>
+    <header>
+        <h1>&lt;link&gt; - Підключення ресурсів</h1>
+    </header>
+
+    <main>
+        <section>
+            <h2>Опис</h2>
+            <p>Тег &lt;link&gt; (укр. – “посилання”) в HTML використовується для підключення зовнішніх ресурсів, зокрема стилів CSS, до веб-сторінки. Це
+            самозакриваючий тег, який дозволяє зв’язувати сторінку з іншими файлами, такими як стилі, шрифти або іконки. Тег &lt;link&gt; є важливим елементом для налаштування зовнішнього вигляду сторінки та взаємодії з іншими ресурсами.</p>
+
+            <p>Основне призначення тега &lt;link&gt; — це підключення зовнішніх файлів, зокрема для стилів (CSS), шрифтів та іконок, до HTML-документа. Тег &lt;link&gt; зазвичай розміщується в секції &lt;head&gt; документа для того, щоб ресурси завантажувались до рендерингу сторінки.</p>
+        </section>
+
+        <section>
+            <h2>Приклад використання</h2>
+            <pre><code>&lt;head&gt;
+  &lt;link rel="stylesheet" href="style.css"&gt;
+  &lt;link rel="icon" href="favicon.ico"&gt;
+  &lt;link href="https://fonts.googleapis.com/..." rel="stylesheet"&gt;
+&lt;/head&gt;</code></pre>
+        </section>
+
+        <section>
+            <h2>Важливі атрибути</h2>
+            <ul>
+                <li><strong>rel="stylesheet"</strong> — підключення CSS</li>
+                <li><strong>href</strong> — шлях до файлу</li>
+                <li><strong>media</strong> — для адаптивних стилів</li>
+                <li><strong>type</strong> — тип файлу</li>
+            </ul>
+
+            <h2>Додаткові моменти</h2>
+            <ul>
+                <li>Тег &lt;link&gt; з атрибутом rel="stylesheet" є найбільш використовуваним для підключення зовнішніх файлів стилів CSS.</li>
+                <li>Завжди підключайте стилі в &lt;head&gt; для того, щоб вони завантажувались до рендерингу контенту сторінки, що дозволяє уникнути мерехтіння стилів.</li>
+                <li>Використання CSS-медіа запитів через атрибут media дозволяє забезпечити адаптивність сайту для різних пристроїв.</li>
+            </ul>
+            <a href="../index.html" class="back-btn">← Назад до списку</a>
+        </section>
+    </main>
+    <footer>
+        <p>Проєкт підготували учениці 10 класу Харківська Анна та Затерка Марія</p>
+    </footer>
+</body>
+
+</html>
